@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /login
+Allow: /register
+Allow: /forgot-password
+Disallow: /
+Disallow: /reset-password
+
+Sitemap: https://example.com/sitemap.xml
